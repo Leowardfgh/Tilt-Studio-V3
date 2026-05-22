@@ -1,0 +1,21 @@
+.jh {
+  height: 50vw;
+  width: 90%;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.jeu {
+  display: flex;
+  justify-content: center;
+  margin-top: 2vw;
+}
+
+#btnj {
+  margin: 2vw;
+  background-color: rgb(7, 61, 0);
+  border: 1px white solid;
+  color: rgb(196, 196, 196);
+  border-radius: 40px;
+}

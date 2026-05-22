@@ -1,0 +1,17 @@
+#rootdbg {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.txt {
+  color: white;
+  font-size: 3vw;
+}
+
+.txt:nth-child(2) {
+  color: aqua;
+  text-shadow: 0 0 10px blue;
+}
